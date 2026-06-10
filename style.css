@@ -1,0 +1,402 @@
+/* --- Document Parameter Resets & Vibrant System Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+}
+
+:root {
+    --primary-neon-coral: #ff4a5a;   /* Bright Colorful Coral */
+    --secondary-vivid-teal: #00b4d8; /* Electric Water Cyan Blue */
+    --accent-bright-amber: #ffb703;  /* Warm Gold Glow */
+    --deep-slate-base: #0f172a;      /* Dark Theme Contrast Core */
+    --soft-ice-blue-bg: #f8fafc;     /* Clear Page Layout Accent */
+    --pure-white: #0c0202;
+    --text-charcoal: #1e293b;
+    --text-muted-gray: #64748b;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px; /* 1rem default = 16px value spacing foundation */
+}
+
+body {
+    background-color: var(--soft-ice-blue-bg);
+    color: var(--text-charcoal);
+    line-height: 1.6;
+}
+
+/* --- Navigation Header Section (Utilizing Flexbox Engine) --- */
+header {
+    background-color: var(--pure-white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 6%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 25px rgba(15, 23, 42, 0.06);
+}
+
+header .logo-branding {
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: var(--primary-neon-coral);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+header .logo-branding i {
+    color: var(--secondary-vivid-teal);
+}
+
+.navigation-links ul {
+    display: flex;
+    list-style: none;
+    gap: 2.25rem;
+}
+
+.navigation-links ul li a {
+    text-decoration: none;
+    color: var(--text-charcoal);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navigation-links ul li a:hover {
+    color: var(--primary-neon-coral);
+}
+
+/* Hiding default menu control components */
+#mobile-nav-toggle {
+    display: none;
+}
+
+header .hamburger-menu-btn {
+    font-size: 1.65rem;
+    color: var(--text-charcoal);
+    cursor: pointer;
+    display: none;
+}
+
+/* --- Hero Banner Display Structure --- */
+.hero-banner-showcase {
+    background: linear-gradient(135px, rgba(15, 23, 42, 0.9), rgba(0, 180, 216, 0.55)), 
+                url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 1.5rem;
+    color: var(--pure-white);
+}
+
+.hero-text-overlay {
+    max-width: 820px;
+}
+
+.hero-text-overlay .animated-tagline {
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 3.5px;
+    color: var(--accent-bright-amber);
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 1.25rem;
+}
+
+.hero-text-overlay h1 {
+    font-size: 3.6rem;
+    line-height: 1.15;
+    margin-bottom: 1.5rem;
+    font-weight: 800;
+}
+
+.hero-text-overlay p {
+    font-size: 1.25rem;
+    margin-bottom: 2.5rem;
+    opacity: 0.92;
+}
+
+.call-to-action-btn {
+    display: inline-block;
+    padding: 0.95rem 2.8rem;
+    background: linear-gradient(45px, var(--primary-neon-coral), #ff6b6b);
+    color: var(--pure-white);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    box-shadow: 0 6px 20px rgba(255, 74, 90, 0.45);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.call-to-action-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(255, 74, 90, 0.6);
+}
+
+/* --- About/Features View Block (Utilizing CSS Grid Engine) --- */
+.app-features-section {
+    padding: 6.5rem 8%;
+    background-color: var(--pure-white);
+    text-align: center;
+}
+
+.section-header-title {
+    font-size: 2.45rem;
+    color: var(--deep-slate-base);
+    margin-bottom: 1rem;
+    font-weight: 800;
+}
+
+.brand-mission-statement {
+    max-width: 660px;
+    margin: 0 auto 4rem auto;
+    color: var(--text-muted-gray);
+    font-size: 1.15rem;
+}
+
+.features-responsive-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(285px, 1fr));
+    gap: 2.5rem;
+}
+
+.feature-item-card {
+    padding: 3rem 2rem;
+    background: var(--soft-ice-blue-bg);
+    border-radius: 20px;
+    border-bottom: 5px solid var(--secondary-vivid-teal);
+    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.3s ease;
+}
+
+.feature-item-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+}
+
+.feature-card-icon {
+    font-size: 3.25rem;
+    color: var(--primary-neon-coral);
+    margin-bottom: 1.5rem;
+}
+
+.feature-item-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    color: var(--deep-slate-base);
+}
+
+.feature-item-card p {
+    color: var(--text-muted-gray);
+}
+
+/* --- Trending Destinations Block Layout (Flexbox Base) --- */
+.popular-destinations-section {
+    padding: 6.5rem 8%;
+}
+
+.popular-destinations-section .section-header-title {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.destinations-flexbox-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    justify-content: center;
+}
+
+.destination-showcase-card {
+    background-color: var(--pure-white);
+    flex: 1 1 calc(33.333% - 2.5rem);
+    min-width: 300px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+}
+
+.card-image-viewport {
+    overflow: hidden;
+    height: 265px;
+}
+
+.destination-showcase-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease-out;
+}
+
+.destination-showcase-card:hover img {
+    transform: scale(1.07);
+}
+
+.card-text-details {
+    padding: 1.85rem;
+}
+
+.card-text-details h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.6rem;
+    color: var(--deep-slate-base);
+}
+
+.card-text-details p {
+    color: var(--text-muted-gray);
+}
+
+/* --- Interactive Contact Container Interface --- */
+.interactive-contact-form-section {
+    padding: 6.5rem 5%;
+    background: linear-gradient(135px, var(--secondary-vivid-teal), var(--primary-neon-coral));
+    display: flex;
+    justify-content: center;
+}
+
+.contact-card-box {
+    background-color: var(--pure-white);
+    padding: 3.5rem;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 630px;
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.16);
+}
+
+.contact-card-box h2 {
+    text-align: center;
+    color: var(--deep-slate-base);
+    font-size: 2.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.contact-card-box p {
+    text-align: center;
+    color: var(--text-muted-gray);
+    margin-bottom: 2.5rem;
+}
+
+.form-input-wrapper {
+    margin-bottom: 1.6rem;
+}
+
+.form-input-wrapper label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.55rem;
+    color: var(--text-charcoal);
+}
+
+.form-input-wrapper input,
+.form-input-wrapper textarea {
+    width: 100%;
+    padding: 0.95rem 1.2rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    outline: none;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-input-wrapper input:focus,
+.form-input-wrapper textarea:focus {
+    border-color: var(--secondary-vivid-teal);
+    box-shadow: 0 0 0 4px rgba(0, 180, 216, 0.15);
+}
+
+.form-submit-action-btn {
+    width: 100%;
+    padding: 1.15rem;
+    background-color: var(--deep-slate-base);
+    color: var(--pure-white);
+    border: none;
+    border-radius: 12px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-submit-action-btn:hover {
+    background-color: #1e293b;
+}
+
+/* --- Document Footer Segment --- */
+footer {
+    background-color: var(--deep-slate-base);
+    color: rgba(255, 255, 255, 0.68);
+    text-align: center;
+    padding: 2.6rem 1.5rem;
+    font-size: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+footer strong {
+    color: var(--secondary-vivid-teal);
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints Optimization (Media Queries)
+   ========================================================================== */
+
+/* Tablet Viewport Optimization Boundary */
+@media (max-width: 1024px) {
+    html {
+        font-size: 15px; 
+    }
+    .app-features-section, .popular-destinations-section {
+        padding: 5rem 4%;
+    }
+    .destination-showcase-card {
+        flex: 1 1 calc(50% - 2.5rem);
+    }
+}
+
+/* Mobile Smartphone Viewport Stacking Optimization Boundary */
+@media (max-width: 768px) {
+    header .hamburger-menu-btn {
+        display: block; 
+    }
+
+    .navigation-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--pure-white);
+        border-top: 1px solid #f1f5f9;
+        display: none; 
+    }
+
+    .navigation-links ul {
+        flex-direction: column;
+        padding: 2rem;
+        gap: 1.8rem;
+        text-align: center;
+    }
+
+    /* Reveals drawer navigation dynamically when checking hamburger switch */
+    #mobile-nav-toggle:checked ~ .navigation-links {
+        display: block;
+    }
+
+    .hero-text-overlay h1 {
+        font-size: 2.65rem;
+    }
+
+    .destination-showcase-card {
+        flex: 1 1 100%; /* Forces cards to seamlessly stack vertically */
+    }
+
+    .contact-card-box {
+        padding: 2.5rem 1.5rem;
+    }
+}
